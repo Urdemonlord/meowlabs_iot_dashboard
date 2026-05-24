@@ -1,0 +1,6 @@
+{
+  "name": "MeowLabs",
+  "description": "Adaptive native Android dashboard for real-time heterogeneous IoT analytics grids and telemetry streams with local Room SQLite replication",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

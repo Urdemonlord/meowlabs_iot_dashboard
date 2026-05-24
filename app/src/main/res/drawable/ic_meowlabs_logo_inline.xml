@@ -1,0 +1,227 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- 1. Glowing Halo ring background of IoT signals -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M 30,22 C 14,35 14,65 30,78" />
+
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M 70,22 C 86,35 86,65 70,78" />
+
+    <!-- Wireless Signal Waves representing IoT network -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 81 35 A 8 8 0 0 1 81 47" />
+
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 86 30 A 12 12 0 0 1 86 52" />
+
+    <!-- Beacon Dot -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 74.5 41 A 1.5 1.5 0 1 0 77.5 41 A 1.5 1.5 0 1 0 74.5 41" />
+
+    <!-- 2. The Cute Cat Head rising up -->
+    <!-- Left Ear (Back) -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 32,22 L 48,36 L 28,40 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 34,25 L 44,35 L 31,38 Z" />
+
+    <!-- Right Ear (Back) -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 68,22 L 52,36 L 72,40 Z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 66,25 L 56,35 L 69,38 Z" />
+
+    <!-- Cat Head & Body Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 30,48 C 30,36 70,36 70,48 C 70,60 30,60 30,48 Z" />
+
+    <!-- Cute Dark patch on top of head -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 34,42 C 40,36 60,36 66,42 C 55,42 45,42 34,42 Z" />
+
+    <!-- Cute Eyes -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 39.5 45 A 2.5 2.5 0 1 0 44.5 45 A 2.5 2.5 0 1 0 39.5 45" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 40.2 44 A 0.8 0.8 0 1 0 41.8 44 A 0.8 0.8 0 1 0 40.2 44" />
+
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 55.5 45 A 2.5 2.5 0 1 0 60.5 45 A 2.5 2.5 0 1 0 55.5 45" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 56.2 44 A 0.8 0.8 0 1 0 57.8 44 A 0.8 0.8 0 1 0 56.2 44" />
+
+    <!-- Nose & Mouth -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 49.5,48.5 L 50.5,48.5 L 50,49.5 Z" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 47,50.5 Q 48.5,52.5 50,50.5 Q 51.5,52.5 53,50.5" />
+
+    <!-- Whiskers -->
+    <!-- Left -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 25,44 L 15,43" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 23,48 L 13,48" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 24,52 L 14,53" />
+
+    <!-- Right -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 75,44 L 85,43" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 77,48 L 87,48" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 76,52 L 86,53" />
+
+    <!-- Cute paws hanging over the console -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M 34,57 C 34,53 40,53 40,57 C 40,60 34,60 34,57 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M 60,57 C 60,53 66,53 66,57 C 66,60 60,60 60,57 Z" />
+
+    <!-- 3. The IoT Console Dashboard Board -->
+    <!-- Frame -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:pathData="M 22,57 h 56 a 4,4 0 0 1 4,4 v 24 a 4,4 0 0 1 -4,4 h -56 a 4,4 0 0 1 -4,-4 v -24 a 4,4 0 0 1 4,-4 Z" />
+
+    <!-- Mini Chart inside dashboard -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M 26,67 L 34,63 L 42,70 L 50,62 L 55,65" />
+
+    <!-- Tiny nodes on chart -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 25 67 A 1 1 0 1 0 27 67 A 1 1 0 1 0 25 67" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 33 63 A 1 1 0 1 0 35 63 A 1 1 0 1 0 33 63" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 41 70 A 1 1 0 1 0 43 70 A 1 1 0 1 0 41 70" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 49 62 A 1 1 0 1 0 51 62 A 1 1 0 1 0 49 62" />
+
+    <!-- Speedometer dialect gauge in console -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.0"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M 62 70 A 5 5 0 0 1 72 70" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 67,70 L 64,66" />
+
+    <!-- Glowing Grid Status indicator LED -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M 58 78 A 1 1 0 1 0 60 78 A 1 1 0 1 0 58 78" />
+
+    <!-- Horizontal text slots represent code scripts -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 63,75 H 73" />
+    <path
+        android:strokeColor="#475569"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 63,79 H 70" />
+
+    <!-- Vertical Bar Charts at the bottom -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M 28,81 V 75" />
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M 33,81 V 73" />
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M 38,81 V 77" />
+    <path
+        android:strokeColor="#818CF8"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M 43,81 V 76" />
+
+</vector>
